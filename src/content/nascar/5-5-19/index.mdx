@@ -72,13 +72,13 @@ import dillonCar from "./garage-pics/ty-dillon-car.webp";
   marginBottom={"2rem"}
   maxWidth={"750px"}
   picsArray={[
+    harvickCar,
     almirolaCar1,
     almirolaCar2,
     almirolaCar3,
     almirolaCar4,
     hamlinCar,
     hamlinCar2,
-    harvickCar,
     hemricCar,
     hemricCar2,
     hemricCar3,
@@ -91,13 +91,13 @@ import dillonCar from "./garage-pics/ty-dillon-car.webp";
     dillonCar,
   ]}
   altArray={[
-    "Aric Almirola's car",
-    "Aric Almirola's car",
-    "Aric Almirola's car",
-    "Aric Almirola's car",
-    "Denny Hamlin's car",
-    "Denny Hamlin's car",
     "Kevin Harvick's car",
+    "Aric Almirola's car",
+    "Aric Almirola's car",
+    "Aric Almirola's car",
+    "Aric Almirola's car",
+    "Denny Hamlin's car",
+    "Denny Hamlin's car",
     "Daniel Hemric's car",
     "Daniel Hemric's car",
     "Daniel Hemric's car",
@@ -124,21 +124,31 @@ Part of the ultimate fan pass deal was getting to keep these chairs from the dri
 <ImageCarousel
   marginBottom={"2rem"}
   maxWidth={"750px"}
+  picsArray={[childress, almirola, bowman, bowyer, busch, elliot, larson]}
+  altArray={[
+    "Richard Childress",
+    "Aric Almirola",
+    "Alex Bowman",
+    "Clint Bowyer",
+    "Kurt Busch",
+    "Chase Elliot",
+    "Kyle Larson",
+  ]}
+/>
+
+Here's some pics of the drivers coming in to the drivers meeting. In some of them you can see me holding the flag as they sign it.
+
+<ImageCarousel
+  marginBottom={"2rem"}
+  maxWidth={"750px"}
   picsArray={[
-    almirola,
-    blaney,
-    bowman,
-    bowyer,
-    buescher,
-    busch,
-    chastain,
-    childress,
-    elliot,
     hamlin,
+    blaney,
+    buescher,
+    chastain,
     johnson,
     jones,
     keselowski,
-    larson,
     logano,
     newman,
     stenhouse,
@@ -146,29 +156,22 @@ Part of the ultimate fan pass deal was getting to keep these chairs from the dri
     truex,
   ]}
   altArray={[
-    "Aric Almirola",
-    "Ryan Blaney",
-    "Alex Bowman",
-    "Clint Bowyer",
-    "Chris Buescher",
-    "Kurt Busch",
-    "Ross Chastain",
-    "Richard Childress",
-    "Chase Elliot",
     "Denny Hamlin",
+    "Ryan Blaney",
+    "Chris Buescher",
+    "Ross Chastain",
     "Jimmie Johnson",
     "Erik Jones",
     "Brad Keselowski",
-    "Kyle Larson",
     "Joey Logano",
     "Ryan Newman",
-    "Ricky Stenhouse",
+    "Ricky Stenhouse, Jr.",
     "Daniel Suarez",
     "Martin Truex, Jr.",
   ]}
 />
 
-Here's some pics of the drivers coming in to the drivers meeting. In some of them you can see me holding the flag as they sign it. There was a guy there who had some nice paint markers and carried his chair over from where our section was and he was having the drivers sign that.
+There was a guy there who had some nice paint markers and carried his chair over from where our section was and he was having the drivers sign that.
 
 <Image
   src={flag}
