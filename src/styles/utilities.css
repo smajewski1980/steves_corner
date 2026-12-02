@@ -109,3 +109,10 @@
 .whtsp-no-wrap {
   white-space: nowrap;
 }
+
+.tall-image {
+  max-height: 500px;
+  width: auto !important;
+  margin-inline: auto;
+  display: block;
+}

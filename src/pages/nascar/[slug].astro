@@ -49,7 +49,9 @@ const { Content } = await render(post);
       animateSteve={true}
     />
     <p class='race-winner'>
-      <strong>Race Winner: <em>{post.data.raceWinner}</em></strong>
+      <strong>
+        Race Winner: <em>{post.data.raceWinner}</em>
+      </strong>
     </p>
     <div class='tags-wrapper'>
       <Tags tags={post.data.tags} />
