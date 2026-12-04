@@ -70,8 +70,9 @@ import nascarImage from "../images/nascar_image.webp";
               <a
                 href='/coding'
                 class='card-link'
-                >Coding</a
               >
+                Coding
+              </a>
             </h3>
             <p>
               I absolutely love to code. I would love to be able to make a
@@ -89,8 +90,9 @@ import nascarImage from "../images/nascar_image.webp";
               <a
                 href='/music'
                 class='card-link'
-                >Music</a
               >
+                Music
+              </a>
             </h3>
             <p>
               A kick ass collection of physical media and music memorabilia.
@@ -107,8 +109,9 @@ import nascarImage from "../images/nascar_image.webp";
               <a
                 href='/nascar'
                 class='card-link'
-                >NASCAR</a
               >
+                NASCAR
+              </a>
             </h3>
             <p>
               My first race was in Loudon, NH in 2007. Here is my digital
@@ -122,8 +125,10 @@ import nascarImage from "../images/nascar_image.webp";
 </MainLayout>
 
 <style>
-  body {
-    padding-block-start: 5rem;
+  @media (max-width: 768px) {
+    body {
+      padding-block-start: 5rem;
+    }
   }
 
   section {
@@ -134,10 +139,14 @@ import nascarImage from "../images/nascar_image.webp";
     color: var(--text-color-700);
 
     h1 {
-      font-size: 2.5rem;
+      font-size: var(--heading-1-size);
       line-height: 1.25;
       font-weight: 700;
-      margin-block-end: 1rem;
+      margin-block-end: 5rem;
+
+      @media (max-width: 768px) {
+        margin-block-end: 2rem;
+      }
     }
   }
 

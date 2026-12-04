@@ -44,33 +44,38 @@ const currentPageRange = {
   <section>
     <h1>Nascar Scrapbook</h1>
 
-    {page.currentPage === 1 && 
-    <div class='nascar-hero-wrapper'>
-      <!-- <SearchForm /> -->
-      <div class='image-wrapper'>
-        <Image
-          src={dover50Flag}
-          alt='A commemorative Dover 50 checkered flag with many driver signatures.'
+    {page.currentPage === 1 && (
+      <div class='nascar-hero-wrapper'>
+        <!-- <SearchForm /> -->
+        <div class='image-wrapper'>
+          <Image
+            src={dover50Flag}
+            alt='A commemorative Dover 50 checkered flag with many driver signatures.'
           />
+        </div>
+        <div class='text-wrapper'>
+          <p>
+            Welcome to my digital Nascar scrapbook. I went to my first race in
+            2007, since then, I've gone to a few more... Since I am making this
+            website long after most of these races occurred, there may be less
+            comments in some posts than others.
+          </p>
+          <p>
+            Unfortunately, for some races, I couldn't find any pics that we
+            took... A few are on this first page, and some of the earlier races
+            too. But for the most part, in addition to the ticket stubs, I added
+            a few race pics, video if I had it and there are some pit passes in
+            there too.
+          </p>
+          <p>
+            I am almost done with the Dover 2019 posts, then I can start on the
+            all-star weekend. There is a lot of footage from that one, and
+            another flag with a ton more autographs too. At the bottom of the
+            page, be sure to check out my stats section.
+          </p>
+        </div>
       </div>
-      <div class='text-wrapper'>
-        <p>
-          Welcome to my digital Nascar scrapbook. I went to my first race in
-          2007, since then, I've gone to a few more... Since I am making this
-          website long after most of these races occurred, there may be less
-          comments in some posts than others.
-        </p>
-        <p>
-          Unfortunately, for some races, I couldn't find any pics that we took... A few are on this first page, and some of the earlier races too. But for the most part, in addition to the ticket stubs, I
-          added a few race pics, video if I had it and there are some pit passes
-          in there too.
-        </p>
-        <p>
-           I am almost done with the Dover 2019 posts, then I can start on the all-star weekend. There is a lot of footage from that one, and another flag with a ton more autographs too. At the bottom of the page, be sure to check out my stats section.
-        </p>
-      </div>
-    </div>
-        }
+    )}
     <Pagination
       prevUrl={prevUrl}
       nextUrl={nextUrl}
@@ -78,7 +83,9 @@ const currentPageRange = {
       currentPage={page.currentPage}
     />
     <div class='nascar-card-wrapper'>
-      {page.data.map((post) => <NascarPostCard post={post} />)}
+      {page.data.map((post) => (
+        <NascarPostCard post={post} />
+      ))}
     </div>
     <Pagination
       prevUrl={prevUrl}
@@ -93,6 +100,11 @@ const currentPageRange = {
 </MainLayout>
 
 <style>
+  @media (max-width: 768px) {
+    body {
+      padding-block-start: 5rem;
+    }
+  }
   section {
     max-width: var(--max-width);
     margin-inline: auto;
@@ -101,7 +113,7 @@ const currentPageRange = {
     color: var(--text-color-700);
 
     h1 {
-      font-size: 2.5rem;
+      font-size: var(--heading-1-size);
       line-height: 1.25;
       font-weight: 700;
       margin-block: 1rem 2rem;
@@ -117,7 +129,6 @@ const currentPageRange = {
         flex-basis: 55ch;
 
         p {
-
           margin-block-end: 0.5lh;
         }
       }

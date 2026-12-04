@@ -41,9 +41,9 @@ import hsDiploma from "/public/images/other-certificates/hs-diploma.webp";
       <p>
         For a little while, I got my first taste of the road, as a service tech
         working on forklift batteries and chargers around the state. The shop
-        was 2hrs away in Syracuse, they gave me a van full of parts and my
-        territory was the eastern part of the state mostly. I had to go to the
-        factory in Kentucky for charger school as it was know to the techs.
+        was 2hrs away, they gave me a van full of parts and my territory was the
+        eastern part of the state mostly. I had to go to the factory in Kentucky
+        for charger school.
       </p>
 
       <Image
@@ -68,17 +68,26 @@ import hsDiploma from "/public/images/other-certificates/hs-diploma.webp";
 </MainLayout>
 
 <style>
+  @media (max-width: 768px) {
+    body {
+      padding-block-start: 5rem;
+    }
+  }
   main {
     max-width: var(--max-width);
     margin-inline: auto;
-
+    padding-inline: 1rem;
     h1 {
       margin-block-start: 3rem;
       font-size: var(--heading-1-size);
     }
 
     h1 + p {
-      margin-block: 5rem;
+      margin-block: 3rem 5rem;
+
+      @media (max-width: 800px) {
+        margin-block: 3rem;
+      }
     }
   }
 
@@ -94,15 +103,21 @@ import hsDiploma from "/public/images/other-certificates/hs-diploma.webp";
     max-width: 55rem;
     margin-inline: auto;
     margin-block-end: 5rem;
-    padding-inline: 3rem;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
     justify-items: center;
     align-items: center;
     gap: 2rem;
+    /* padding-inline: 3rem; */
 
     p {
       max-width: 350px;
+    }
+  }
+
+  @media (max-width: 830px) {
+    .enersys-wrapper p {
+      order: 2;
     }
   }
 </style>
