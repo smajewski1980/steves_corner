@@ -1,34 +1,108 @@
 ---
 import { Image } from "astro:assets";
 import MainLayout from "../layouts/MainLayout.astro";
-import nsrt1 from "/images/other-certificates/nsrt-tv.webp";
-import nsrt2 from "/images/other-certificates/nsrt-adv-prod.webp";
-import nsrt3 from "/images/other-certificates/nsrt-honor-grad.webp";
-import enersysFront from "/images/other-certificates/enersys-front.webp";
-import enersysrear from "/images/other-certificates/enersys-rear.webp";
-import hsDiploma from "/images/other-certificates/hs-diploma.webp";
+import nsrt1 from "/public/images/other-certificates/nsrt-tv.webp";
+import nsrt2 from "/public/images/other-certificates/nsrt-adv-prod.webp";
+import nsrt3 from "/public/images/other-certificates/nsrt-honor-grad.webp";
+import enersys from "/public/images/other-certificates/enersys-front.webp";
+import hsDiploma from "/public/images/other-certificates/hs-diploma.webp";
+// STILL NEED TO CHECK STYLES FOR SMALL SCREENS
 ---
 
 <MainLayout>
-  <h1>Achievements</h1>
-  <p>Here are some certificates I have acquired over the years.</p>
+  <main>
+    <h1>Achievements</h1>
+    <p>Here are some other certificates I have earned over the years.</p>
 
-  <p>
-    I wasn't the best behaved kid in high school, but I got my ass in gear at
-    the last minute to be able to get out on time. I was then and still am proud
-    to have that diploma.
-  </p>
+    <div class='nsrt-wrapper'>
+      <Image
+        src={nsrt1}
+        alt='New School of Radio And Television Diploma from the Television & Video Production class.'
+      />
 
-  <p>
-    For a little while, 2003 to 2004, I got my first taste of the road, as a
-    service tech working on forklift batteries and chargers. It taught me a lot
-    about responsibilty since the shop was 120 miles away. I had to go to
-    Kentucky for charger school as they called it.
-  </p>
+      <Image
+        src={nsrt2}
+        alt='New School of Radio And Television Diploma from the Multimedia & Advanced Production class.'
+      />
 
-  <p>
-    Ah, and The New School. Where I found my true love... No, thats not some
-    weird artsy statement, I met the love of my life Heather who was in a class
-    in the next room over.
-  </p>
+      <Image
+        src={nsrt3}
+        alt='New School of Radio And Television Honor Graduate Certificate from the T.V. class.'
+      />
+
+      <p>
+        Ah, The New School. Where I found my true love... No, thats not some
+        artsy statement about shooting video, I met the love of my life Heather
+        who was in a class in the next room over.
+      </p>
+    </div>
+
+    <div class='enersys-wrapper'>
+      <p>
+        For a little while, I got my first taste of the road, as a service tech
+        working on forklift batteries and chargers around the state. The shop
+        was 2hrs away in Syracuse, they gave me a van full of parts and my
+        territory was the eastern part of the state mostly. I had to go to the
+        factory in Kentucky for charger school as it was know to the techs.
+      </p>
+
+      <Image
+        src={enersys}
+        alt='Certificate of Accomplishment from Enersys Inc for Motive Power Service Procedures.'
+      />
+    </div>
+
+    <div class='hs-wrapper'>
+      <Image
+        src={hsDiploma}
+        alt='High school diploma from Mohonasen High School.'
+      />
+
+      <p>
+        I wasn't the best behaved kid in high school, but I got my ass in gear
+        at the last minute to be able to get out on time. I was then, and still
+        am proud to have that diploma.
+      </p>
+    </div>
+  </main>
 </MainLayout>
+
+<style>
+  main {
+    max-width: var(--max-width);
+    margin-inline: auto;
+
+    h1 {
+      margin-block-start: 3rem;
+      font-size: var(--heading-1-size);
+    }
+
+    h1 + p {
+      margin-block: 5rem;
+    }
+  }
+
+  img {
+    max-width: 350px;
+    width: 100%;
+    height: auto;
+  }
+
+  .nsrt-wrapper,
+  .enersys-wrapper,
+  .hs-wrapper {
+    max-width: 55rem;
+    margin-inline: auto;
+    margin-block-end: 5rem;
+    padding-inline: 3rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+    justify-items: center;
+    align-items: center;
+    gap: 2rem;
+
+    p {
+      max-width: 350px;
+    }
+  }
+</style>
