@@ -8,6 +8,7 @@ coverImageAlt: "Two concert ticket stubs from R.E.M. concerts in 1995 & 1999."
 dateAdded: 2026-08-24
 ---
 
+import TicketStubs from "../../../../components/TicketStubs.astro";
 import { Image } from "astro:assets";
 import bootleg from "./rem-concert-bootleg.webp";
 import reba from "./tx-1993-3-19.webp";
@@ -44,12 +45,89 @@ import primus from "./tx-2011-9-27.webp";
 import icedEarth from "./tx-2012-3-11.webp";
 import weirdAl from "./tx-2015-7-11.webp";
 import herb from "./tx-2024-7-16.webp";
-import glenMiller from "./tx-2024-11-12.webp";
+import glennMillerBand from "./tx-2024-11-12.webp";
 
 <Image
   src={bootleg}
   alt='A bootleg VHS tape of the 1995 concert.'
-  class='tall-image'
+  class='rem-bootleg-vhs'
 />
 
 A few years after the 1995 concert, I found this VHS tape in one of the local music shops.
+
+<TicketStubs
+  stubImages={[
+    reba,
+    floyd,
+    rem1,
+    nugent,
+    rem2,
+    zzTop,
+    motleyCrue,
+    acDc,
+    roth,
+    aerosmith,
+    sevendust,
+    lifeOfAgony,
+    hatebreed1,
+    lessThanJake,
+    collectiveSoul,
+    coheed1,
+    queensryche,
+    hatebreed2,
+    clutch,
+    dio,
+    plus44,
+    three11,
+    genesis,
+    a7x,
+    offspring,
+    dreamTheater,
+    coheed2,
+    georgeClinton,
+    bullet,
+    blink,
+    primus,
+    icedEarth,
+    weirdAl,
+    herb,
+    glennMillerBand,
+  ]}
+  stubImagesAlts={[
+    "A concert ticket stub for Reba McEntire and Brooks And Dunn on March 19th, 1993.",
+    "A concert ticket stub for Pink Floyd on June 6th, 1994.",
+    "A concert ticket stub for R.E.M. on June 20th, 1995.",
+    "A concert ticket stub for The Rock Never Stops Tour featuring Ted Nugent, Quiet Riot, Slaughter and Night Ranger on June 30th, 1999",
+    "A concert ticket stub for R.E.M. on September 8th, 1999.",
+    "A concert ticket stub for Z.Z. Top and Lynyrd Skynyrd on January 25th, 2000.",
+    "A concert ticket stub for Motley Crue and Megadeth on August 7th, 2000.",
+    "A concert ticket stub for AC/DC on May 7th, 2001.",
+    "A concert ticket stub for Sammy Hagar and David Lee Roth on August 24th, 2002.",
+    "A concert ticket stub for Aerosmith and Kiss on November 28th, 2003.",
+    "A concert ticket stub for Sevendust on January 6th, 2004.",
+    "A concert ticket stub for Life Of Agony on January 20th, 2004.",
+    "A concert ticket stub for Hatebreed on November 26th, 2004.",
+    "A concert ticket stub for Less Than Jake on April 11th, 2005.",
+    "A concert ticket stub for Collective Soul on April 14th, 2005.",
+    "A concert ticket stub for Coheed And Cambria on November 12th, 2005.",
+    "A concert ticket stub for Queensryche on November 2, 2006.",
+    "A concert ticket stub for Hatebreed on December 23rd, 2006.",
+    "A concert ticket stub for Clutch on March 21st, 2007.",
+    "A concert ticket stub for Heaven And Hell and Megadeth on May 14th, 2007.",
+    "A concert ticket stub for Fall Out Boy, +44, The Academy Is and Cobra Starship on May 30th, 2007.",
+    "A concert ticket stub for 311 and Matisyahu on July 30th, 2007.",
+    "A concert ticket stub for Genesis on September 12th, 2007.",
+    "A concert ticket stub for Avenged Sevenfold, Atreyu and Bullet For My Valentine on March 22nd, 2008.",
+    "A concert ticket stub for Staind, The Offspring, Shinedown, Chevelle, Sum41 and Halestorm on July 12th, 2009.",
+    "A concert ticket stub for Dream Theater on August 4th, 2009.",
+    "A concert ticket stub for Coheed And Cambria on March 25th, 2010.",
+    "A concert ticket stub for George Clinton on July 8th, 2010.",
+    "A concert ticket stub for Bullet For My Valentine on October 2nd, 2010.",
+    "A concert ticket stub for Blink-182 and My Chemical Romance on September 16th, 2011.",
+    "A concert ticket stub for Primus on September 27th, 2011.",
+    "A concert ticket stub for Iced Earth and Symphony X on March 11th, 2012.",
+    "A concert ticket stub for 'Weird Al' Yankovic on July 11th, 2015.",
+    "A concert ticket stub for Herb Alpert And Lani Hall on July 16th, 2024.",
+    "A concert ticket stub for The Glenn Miller Orchestra on November 12, 2024.",
+  ]}
+/>

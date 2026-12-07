@@ -1,0 +1,61 @@
+---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+
+const { stubImages, stubImagesAlts } = Astro.props;
+
+interface Props {
+  stubImages: ImageMetadata[];
+  stubImagesAlts: string[];
+}
+---
+
+<p>
+  The below collection of stubs represents nowhere near all the shows I've been
+  to, just the ones I had to have tickets for. I knew the house sound guy at one
+  of the local venues, for a few years, all I had to do was make a call and I
+  would be on the guest list, I miss those days...
+</p>
+
+<p>
+  There was a bunch of concerts I went to with my Dad when I was little, mostly
+  country. I was the type of kid who saved stuff, for the life of me I have no
+  idea why I never thought of saving those stubs. My first concert was The
+  Monkees in 1986 I think it was, it was one of those sixties comeback tours.
+  Herman's Hermits and a few other bands were there too.
+</p>
+
+<p>
+  Oddly enough, the first stub below for Reba, thats not my stub. That was a
+  show I was at, but I bought a Reba CD at an estate sale a few years back
+  because it had that stub in it.
+</p>
+
+<div class='stubs-wrapper'>
+  {stubImages.map((img, index) => {
+    return (
+      <Image
+        src={img}
+        alt={stubImagesAlts[index]}
+        title={stubImagesAlts[index]}
+      />
+    );
+  })}
+</div>
+
+<style>
+  .stubs-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+
+    img {
+      max-height: 150px;
+      width: auto;
+      max-width: calc(100% - 2rem);
+      border-radius: 0;
+    }
+  }
+</style>
