@@ -116,3 +116,8 @@
   margin-inline: auto;
   display: block;
 }
+
+.queen-article {
+  text-align: center;
+  transform: translateY(-2rem);
+}
