@@ -6,11 +6,18 @@ import FooterNav from "./FooterNav.astro";
   <div class='footer-content'>
     <FooterNav />
     <p>
-      © 2026 Steve Majewski. All rights reserved. Original characters and
-      animations are the property of the author.
+      © 2026-<span id='currYear'></span> Steve Majewski. All rights reserved.
+      Original characters and animations are the property of the author.
     </p>
   </div>
 </footer>
+
+<script>
+  const currentYear = new Date().getFullYear();
+  const currYearSpan = document.getElementById("currYear") as HTMLSpanElement;
+
+  currYearSpan.textContent = currentYear.toString();
+</script>
 
 <style>
   footer {
